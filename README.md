@@ -30,7 +30,7 @@ Works with AI SDK 5, 6 and 7, and with zod 3.25+ or 4.
 npm install oxylabs-ai-sdk ai zod
 ```
 
-Get an API key in the [Oxylabs dashboard](https://dashboard.oxylabs.io/) and set it as
+Get an API key in the [Oxylabs dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-ai-sdk&groupid=877) and set it as
 `OXYLABS_WEB_API_KEY`. Keep it on the server: run these tools in route handlers, server actions or
 scripts, never in browser code.
 
