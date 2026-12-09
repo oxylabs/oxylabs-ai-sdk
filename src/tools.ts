@@ -173,7 +173,7 @@ export function webSearch(options: WebSearchOptions = {}): Tool<WebSearchInput, 
 
 /**
  * A tool that reads one web page through the Oxylabs Web API, including JavaScript-heavy
- * and bot-protected pages, as Markdown or HTML.
+ * and complex pages, as Markdown or HTML.
  */
 export function scrape(options: ScrapeOptions = {}): Tool<ScrapeInput, ScrapeResult> {
   const maxCharacters = options.maxCharacters ?? DEFAULT_SCRAPE_MAX_CHARACTERS;
@@ -181,8 +181,8 @@ export function scrape(options: ScrapeOptions = {}): Tool<ScrapeInput, ScrapeRes
 
   return tool({
     description:
-      "Fetch and read a web page, including JavaScript-heavy and bot-protected ones that a plain " +
-      "fetch can't open. Use it whenever you have a URL and need what is on it. Returns Markdown " +
+      "Fetch and read a web page, including JavaScript-heavy and complex ones that plain HTTP " +
+      "clients can't load reliably. Use it whenever you have a URL and need what is on it. Returns Markdown " +
       "by default. Try without renderJs first; if the page comes back almost empty, call it again " +
       "with renderJs: true.",
     inputSchema: z.object({
