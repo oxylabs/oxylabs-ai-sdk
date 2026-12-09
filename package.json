@@ -1,7 +1,7 @@
 {
   "name": "oxylabs-ai-sdk",
-  "version": "0.1.1",
-  "description": "Oxylabs Web API tools for the Vercel AI SDK: geo-targeted live web search and reading of JavaScript-heavy and bot-protected pages.",
+  "version": "0.1.2",
+  "description": "Oxylabs Web API tools for the Vercel AI SDK: geo-targeted live web search and reading of JavaScript-heavy and complex pages.",
   "license": "MIT",
   "type": "module",
   "homepage": "https://github.com/oxylabs/oxylabs-ai-sdk#readme",
